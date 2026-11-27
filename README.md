@@ -26,25 +26,17 @@
 
 ## System Overview
 
-# Hi, I'm Sheran Shah
+I'm an **AI Engineer & Full-Stack Developer** focused on bridging the gap between applied Artificial Intelligence and scalable software architecture. I build intelligent systems that combine deep learning, computer vision, and modern full-stack engineering — transforming research into interactive, real-world applications.
 
-### Software Engineer | Applied AI & Full-Stack Development
-
-I build intelligent software systems that combine machine learning, computer vision, and modern full-stack engineering.
-
-My work focuses on multimodal deep learning, explainable AI, retrieval-augmented generation, and end-to-end software development.
-
-- 🏆 1st Position — BU-IEEE FYP-II Competition, Fall 2026
-- 📄 First-author research manuscript under journal review
-- 🧠 Co-developer of ParkiSight-AI, a multimodal Parkinson's disease assessment framework
-- 💻 Full-stack development experience with React, Next.js, Python, and Node.js
-- 🌐 Building and deploying AI-powered software products
-- 🤝 Technology leadership, community engagement, and collaborative engineering
-
-**Portfolio:** https://www.sheranshah.codes
-
-**LinkedIn:** https://www.linkedin.com/in/sheran-shah/
-
+- **Current Mission:** Engineering end-to-end AI systems that bridge research, intelligent automation, and software development.
+- **Research:** Co-developed **ParkiSight-AI**, a multimodal deep learning framework for Parkinson's disease assessment using 3D medical imaging and clinical biomarkers.
+- **Achievement:** Secured **1st Position at the BU-IEEE FYP-II Competition, Fall 2026**.
+- **Publication:** First author of a clinical AI research manuscript currently under journal review.
+- **Building:** An MVP for a digital payments device designed to help small street vendors accept cashless payments.
+- **Professional Experience:** Full-stack development at Neusoftix, web development at GS TEN, and independent freelance projects.
+- **Core Strengths:** Deep Learning, Computer Vision, Multimodal AI, Generative AI, RAG, Full-Stack Development, and Cloud Deployment.
+- **Leadership:** AI Club, Tech Fusion 2026, technical communities, and university-level initiatives.
+- **Ask me about:** `Python`, `PyTorch`, `TensorFlow`, `React`, `Next.js`, `TypeScript`, `Node.js`, `FastAPI`, and `RAG`.
 <br/>
 
 ## Tech Stack
