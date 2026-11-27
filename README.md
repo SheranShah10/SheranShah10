@@ -62,44 +62,81 @@ I'm an **AI Engineer & Full-Stack Developer** focused on bridging the gap betwee
 
 <br/>
 
+
 ## Featured Projects
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [Parkinson's Progression Predictor](https://github.com/SheranShah10/Parkinson)
-Final Year Project — an ML benchmark pipeline predicting Parkinson's disease severity, stage, and progression from patient data.
+###  [ParkiSight-AI](https://parkisightai.vercel.app/)
 
-`Python` `Machine Learning` `Data Science`
+A multimodal deep learning framework for Parkinson's disease severity assessment, staging, and progression prediction using 3D DaTscan imaging and clinical biomarkers.
+
+- 1,467 participants across 8,802 clinical visits
+- 3D CNN and multimodal attention architecture
+- Explainable AI using SHAP and 3D Grad-CAM
+- 🏆 1st Position — BU-IEEE FYP-II Competition, Fall 2026
+- First-author research manuscript under journal review
+
+`Python` `PyTorch` `3D CNN` `Computer Vision` `Multimodal AI` `XAI`
+
+[🌐 Live Demo](https://parkisightai.vercel.app/)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [Rag-System](https://github.com/SheranShah10/Rag-System)
-A Retrieval-Augmented Generation system that grounds LLM responses in real, external data.
+### 🤖 [InsightAI — RAG Platform](https://github.com/SheranShah10/Rag-System)
 
-`TypeScript` `AI/ML`
+An AI-powered document intelligence platform that enables users to interact with PDFs through context-aware conversations powered by Retrieval-Augmented Generation.
+
+- Semantic document search and retrieval
+- Context-aware LLM responses
+- Document chunking and vector embeddings
+- Streaming AI responses and responsive interface
+- Cloud-based deployment
+
+`Next.js` `TypeScript` `LangChain` `Gemini API` `RAG` `Generative AI`
+
+[🌐 Live Demo](https://rag-system-navy-two.vercel.app/) · [📂 Source Code](https://github.com/SheranShah10/Rag-System)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [University Bus Tracking System](https://github.com/SheranShah10/University-Bus-Tracking-System)
-A real-time tracking solution built to help students monitor university transport.
+### 🚌 [University Bus Tracking System](https://github.com/SheranShah10/University-Bus-Tracking-System)
 
-`Full-Stack`
+A full-stack transportation management platform designed to streamline university transport operations and provide real-time bus tracking.
+
+- Role-based access for administrators, drivers, and students
+- Google Maps API integration
+- JWT-based authentication and authorization
+- RESTful backend architecture
+- MongoDB-based data management
+
+`JavaScript` `Node.js` `Express.js` `MongoDB` `JWT` `Google Maps API`
+
+[📂 Source Code](https://github.com/SheranShah10/University-Bus-Tracking-System)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [Portfolio](https://github.com/SheranShah10/Sheran_Portfolio)
-My personal developer portfolio — showcasing projects, skills, and experience.
+### 🌐 [AI-Powered Developer Portfolio](https://github.com/SheranShah10/Sheran_Portfolio)
 
-`JavaScript`
+An interactive developer portfolio combining modern frontend engineering, motion design, and conversational artificial intelligence.
+
+- Gemini-powered conversational assistant
+- Interactive command center and keyboard navigation
+- Dynamic technical skill visualization
+- Advanced animations and smooth scrolling
+- Responsive, component-based architecture
+
+`React.js` `Vite` `Framer Motion` `Gemini API` `Lenis` `Vercel`
+
+[🌐 Live Website](https://www.sheranshah.codes/) · [📂 Source Code](https://github.com/SheranShah10/Sheran_Portfolio)
 
 </td>
 </tr>
@@ -108,6 +145,7 @@ My personal developer portfolio — showcasing projects, skills, and experience.
 </div>
 
 <br/>
+
 
 ## Developer Dashboard
 
