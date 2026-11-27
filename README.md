@@ -26,13 +26,24 @@
 
 ## System Overview
 
-I'm an **AI Engineer & Full-Stack Developer**, and IT undergraduate at **Bahria University, Islamabad**, focused on bridging the gap between applied Artificial Intelligence and robust, scalable web architecture. I design intelligent systems on the backend and pair them with clean, responsive interfaces on the front.
+# Hi, I'm Sheran Shah
 
-- **Current Mission:** Integrating machine learning models into modern web frameworks
-- **Building:** an MVP for a digital payments device that helps small street vendors accept cashless payments
-- **Final Year Project:** benchmarking ML models to predict Parkinson's disease severity, stage, and progression
-- **Core Strengths:** neural networks, the React/Node ecosystem, and cloud deployment
-- **Ask me about:** `Python`, `TensorFlow`/`PyTorch`, `React` & `Next.js`, `TypeScript`
+### Software Engineer | Applied AI & Full-Stack Development
+
+I build intelligent software systems that combine machine learning, computer vision, and modern full-stack engineering.
+
+My work focuses on multimodal deep learning, explainable AI, retrieval-augmented generation, and end-to-end software development.
+
+- 🏆 1st Position — BU-IEEE FYP-II Competition, Fall 2026
+- 📄 First-author research manuscript under journal review
+- 🧠 Co-developer of ParkiSight-AI, a multimodal Parkinson's disease assessment framework
+- 💻 Full-stack development experience with React, Next.js, Python, and Node.js
+- 🌐 Building and deploying AI-powered software products
+- 🤝 Technology leadership, community engagement, and collaborative engineering
+
+**Portfolio:** https://www.sheranshah.codes
+
+**LinkedIn:** https://www.linkedin.com/in/sheran-shah/
 
 <br/>
 
